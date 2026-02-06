@@ -1,0 +1,13 @@
+:root {
+  --color-background: #f0f0f0;
+  
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  justify-self: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
